@@ -3,5 +3,5 @@ numpy==1.26.2
 pandas==2.1.4
 pandas_ta==0.3.14b
 Requests==2.31.0
-setuptools==68.1.2
+setuptools==78.1.1
 websocket_client==1.5.1
